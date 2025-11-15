@@ -12,7 +12,7 @@ A beautiful and modern memory matching game built with Flutter.
 
 ## Screenshots
 
-![Game Screenshot](screenshots/gameplay.png)
+![Game Screenshot](screenshots/)
 
 ## Getting Started
 
